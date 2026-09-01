@@ -10,9 +10,9 @@ No es un portafolio de bootcamp con datasets genéricos: cada proyecto parte de 
 
 | Carpeta | Contenido |
 |---|---|
-| `/powerbi` | Dashboards e informes visuales sobre indicadores WASH |
-| `/sql` | Consultas y scripts de práctica contra bases de datos PostgreSQL con datos reales del sector |
-| `/julia-sandbox` | Notebooks y scripts de exploración en Julia (en aprendizaje activo) |
+| `/Power-BI` | Dashboards e informes visuales sobre indicadores WASH |
+| `/sql-practica` | Consultas y scripts de práctica contra bases de datos PostgreSQL con datos reales del sector |
+| `/julia` | Notebooks y scripts de exploración en Julia (en aprendizaje activo) |
 | `/datasets` | Datos usados o enlaces a las fuentes originales (SIASAR, mWater, HDX) |
 | `/docs` | Notas de aprendizaje, cronograma y referencias |
 
